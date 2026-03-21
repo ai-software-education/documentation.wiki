@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+Welcome to the documentation wiki! Здесь вы можете ознакомиться с различными инструкциями по работе с данной системой
